@@ -16,6 +16,8 @@ I'm Bobur.
 - My role: Designed and implemented the full ROS 2 system, including the shared map publisher, task allocator, robot agent nodes, launch/config files and unit tests for the allocation algorithm.
 - [CAN-Bus Joint Controller] (https://github.com/DeadX05/can-joint-controller.git) - Two-node ESP32 robotic joint controller over CAN bus, with PID position control for an N20 motor, encoder feedback, telemetry logging, CAD mount design, and demo media.
 - My role: Designed the CAN command/status protocol, implemented the Node B supervisor firmware, handled integration testing, telemetry logging flow, and project documentation.
+- - [HRI Legibility of Robot Motion] (https://github.com/ALMOWAFI/HRI2026-Legibility-Of-Robots-Motion.git) - Human-robot interaction study on a UR5e arm (ROS 1 / MoveIt) comparing predictable and legible reaching motions, where participants guess which of four cubes the robot is reaching for and rate their confidence, with a constrained optimizer that generates legible trajectories and a game-based participant interface.
+- My role: Ran the study game during experiment sessions with participants, tested the game flow for errors during development, and made changes to the participant interface, such as adjusting the highest possible score.
 
 
 
